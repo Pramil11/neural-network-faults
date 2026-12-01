@@ -1,0 +1,4 @@
+Model,Architecture,Training Accuracy,Validation Accuracy,Test Accuracy
+Model 1,27-32-7 (ReLU),83.51,73.71,71.79
+Model 2,27-64-32-7 (ReLU),94.27,78.35,73.33
+Model 3,27-64-32-16-7 (Tanh),97.74,78.35,74.36
